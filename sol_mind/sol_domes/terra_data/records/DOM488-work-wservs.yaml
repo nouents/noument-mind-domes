@@ -1,0 +1,15 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: work
+concept: wservs
+address: work/wservs
+state: live
+registered_at: '2026-11-18T18:44:58Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-11-18T18:44:58Z'
+  by: noument/mind/domes
+  state: live
+  reason: a ment's own service instances (S###, own data); the service-type schema in its logic (canon); dues are generated
+    from them (DEC717)
+id: DOM488

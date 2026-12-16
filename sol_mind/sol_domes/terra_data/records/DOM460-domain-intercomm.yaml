@@ -1,0 +1,15 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: domain
+concept: intercomm
+address: domain/intercomm
+state: live
+registered_at: '2026-11-03T22:18:39Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-11-03T22:18:39Z'
+  by: noument/mind/domes
+  state: live
+  reason: 'Exchanges with outside agents: the lanes, the protocol, owner routing, an exchange ledger with hash receipts and
+    a deliverable register'
+id: DOM460

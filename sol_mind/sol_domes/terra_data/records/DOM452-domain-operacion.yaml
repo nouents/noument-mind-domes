@@ -1,0 +1,19 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: domain
+concept: operacion
+address: domain/operacion
+state: removed
+registered_at: '2026-11-02T21:04:36Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-11-02T21:04:36Z'
+  by: noument/mind/domes
+  state: live
+  reason: Move a deal only along its legal states, and name the agreed price and the parties at close.
+- at: '2026-11-13T10:51:01Z'
+  by: noument/mind/domes
+  state: removed
+  reason: 'DEC645 (T11367): moved whole to realstater''s tree by mentor; it continues as realstater/domain/operacion, registered
+    in her own register'
+id: DOM452

@@ -1,0 +1,14 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: common
+concept: cknow
+address: common/cknow
+state: live
+registered_at: '2026-10-31T19:45:14Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-10-31T19:45:14Z'
+  by: noument/mind/domes
+  state: live
+  reason: 'J272 s008: backfill noument''s domes'
+id: DOM016

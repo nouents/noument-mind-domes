@@ -1,0 +1,20 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: mind
+concept: settings
+address: mind/settings
+state: live
+registered_at: '2026-10-31T19:45:14Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-10-31T19:45:14Z'
+  by: noument/mind/domes
+  state: live
+  reason: 'J272 s008: backfill noument''s domes'
+- at: '2026-11-13T15:43:53Z'
+  by: noument/mind/domes
+  reason: 'canon lifecycle: relocate'
+  address: mind/settings
+id: DOM046
+past_addresses:
+- mind/mindset

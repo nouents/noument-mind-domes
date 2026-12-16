@@ -1,0 +1,19 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: domain
+concept: mandato
+address: domain/mandato
+state: removed
+registered_at: '2026-11-02T21:04:26Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-11-02T21:04:26Z'
+  by: noument/mind/domes
+  state: live
+  reason: Record the owner's instruction, its kind, fees, scope and dates, apart from the property itself.
+- at: '2026-11-13T10:50:59Z'
+  by: noument/mind/domes
+  state: removed
+  reason: 'DEC645 (T11367): moved whole to realstater''s tree by mentor; it continues as realstater/domain/mandato, registered
+    in her own register'
+id: DOM448

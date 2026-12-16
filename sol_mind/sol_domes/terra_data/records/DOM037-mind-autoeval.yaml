@@ -1,0 +1,20 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: mind
+concept: selfimprove
+address: mind/selfimprove
+state: live
+registered_at: '2026-10-31T19:45:14Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-10-31T19:45:14Z'
+  by: noument/mind/domes
+  state: live
+  reason: 'J272 s008: backfill noument''s domes'
+- at: '2026-11-13T17:28:26Z'
+  by: noument/mind/domes
+  reason: 'canon lifecycle: relocate'
+  address: mind/selfimprove
+id: DOM037
+past_addresses:
+- mind/autoeval

@@ -1,0 +1,16 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: mind
+concept: teaming
+address: mind/teaming
+state: retired
+kind: rename
+successor: mind/agents
+registered_at: '2026-10-31T19:45:16Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-10-31T19:45:16Z'
+  by: noument/mind/domes
+  state: retired
+  reason: 'J272 s010: from the matrix''s retired_domes'
+id: DOM101

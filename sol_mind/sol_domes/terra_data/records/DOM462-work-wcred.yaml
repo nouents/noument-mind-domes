@@ -1,0 +1,14 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: work
+concept: wcred
+address: work/wcred
+state: live
+registered_at: '2026-11-04T22:03:03Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-11-04T22:03:03Z'
+  by: noument/mind/domes
+  state: live
+  reason: registered
+id: DOM462

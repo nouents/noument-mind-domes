@@ -1,0 +1,108 @@
+{
+  "readiness": {
+    "schema": "dome.readiness.declaration.v1",
+    "declared_by": "noument 2026-10-31 (T10241): authored from canon.dome.readiness's measured reach. pyyaml reads and writes the records and the schema (do.py:42). common/canon: its matrix accessor and idalloc are loaded from source, and its register and do.py are read. sol: dom.verbs, dom.phrase and dom.call ask a dome through the router, which the static reach does not see because the address is a variable.",
+    "packages": [
+      "pyyaml"
+    ],
+    "domes": [
+      "common/canon"
+    ],
+    "env": [],
+    "tools": [
+      "sol"
+    ]
+  },
+  "DOME_DO_REL_PATH": "sol_mind/sol_domes/terra_logic/do.py",
+  "DOME_META_REL_PATH": "sol_mind/sol_domes/terra_logic/meta.json",
+  "DOME_REL_PATH": "sol_mind/sol_domes",
+  "RECORDS_REL_PATH": "sol_mind/sol_domes/terra_data/records",
+  "RECORDS_REL_PATHS": [
+    "sol_mind/sol_domes/terra_data/records"
+  ],
+  "concept": "domes",
+  "dimension": "mind",
+  "entrypoint": "terra_logic/do.py",
+  "facets": {
+    "data": "terra_data",
+    "logic": "terra_logic"
+  },
+  "folder": "sol_domes",
+  "shape_version": "facet_folder_v4",
+  "description": "The solar-wide dome register: one absolute DOM id per dome, with a state-bearing record at its home ment (J272, DEC579, DEC580).",
+  "scenarios": [
+    "sol <ment>/mind/domes/do.help",
+    "sol <ment>/mind/domes/do.list",
+    "sol <ment>/mind/domes/do.print",
+    "sol <ment>/mind/domes/do.scenarios",
+    "sol <ment>/mind/domes/dom.call",
+    "sol <ment>/mind/domes/dom.check",
+    "sol <ment>/mind/domes/dom.create",
+    "sol <ment>/mind/domes/dom.delete",
+    "sol <ment>/mind/domes/dom.list",
+    "sol <ment>/mind/domes/dom.phrase",
+    "sol <ment>/mind/domes/dom.phrase.check",
+    "sol <ment>/mind/domes/dom.read",
+    "sol <ment>/mind/domes/dom.register",
+    "sol <ment>/mind/domes/dom.resolve",
+    "sol <ment>/mind/domes/dom.retire",
+    "sol <ment>/mind/domes/dom.review",
+    "sol <ment>/mind/domes/dom.scenarios",
+    "sol <ment>/mind/domes/dom.scene",
+    "sol <ment>/mind/domes/dom.schema",
+    "sol <ment>/mind/domes/dom.sentence",
+    "sol <ment>/mind/domes/dom.show",
+    "sol <ment>/mind/domes/dom.switchover.plan",
+    "sol <ment>/mind/domes/dom.switchover.prove",
+    "sol <ment>/mind/domes/dom.switchover.retire",
+    "sol <ment>/mind/domes/dom.switchover.rollback",
+    "sol <ment>/mind/domes/dom.switchover.start",
+    "sol <ment>/mind/domes/dom.switchover.state",
+    "sol <ment>/mind/domes/dom.switchover.stop",
+    "sol <ment>/mind/domes/dom.update",
+    "sol <ment>/mind/domes/dom.verbs",
+    "sol <ment>/mind/domes/records.conform"
+  ],
+  "scenario_inventory_source": "do.scenarios measured live by common/projection project.dome.catalog at 2026-11-24T16:41:29Z (commit 46a729757)",
+  "terra_data": {
+    "default": "ensued"
+  },
+  "operability": {
+    "interpreter": {
+      "python": ">=3.10"
+    },
+    "requires": [
+      "yaml"
+    ],
+    "deps": [
+      "nouents/noument-atmos-dome"
+    ],
+    "env": {
+      "PYTHONPATH": [
+        "$DEP/noument-atmos-dome/sol_atmos/sol_dome/terra_logic/pkg"
+      ]
+    },
+    "scenarios": [
+      {
+        "name": "do.help",
+        "argv": [
+          "sol_mind/sol_domes/terra_logic/do.py",
+          "-x",
+          "do.help",
+          "--format=json"
+        ],
+        "expect_exit": 0
+      },
+      {
+        "name": "do.scenarios",
+        "argv": [
+          "sol_mind/sol_domes/terra_logic/do.py",
+          "-x",
+          "do.scenarios",
+          "--format=json"
+        ],
+        "expect_exit": 0
+      }
+    ]
+  }
+}

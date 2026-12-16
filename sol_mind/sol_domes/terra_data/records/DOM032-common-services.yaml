@@ -1,0 +1,27 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: common
+concept: services
+address: common/services
+state: retired
+registered_at: '2026-10-31T19:45:14Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-10-31T19:45:14Z'
+  by: noument/mind/domes
+  state: live
+  reason: 'J272 s008: backfill noument''s domes'
+- at: '2026-11-18T20:13:15Z'
+  by: noument/mind/domes
+  reason: 'canon lifecycle: retire'
+  state: retired
+  kind: dissolution
+  successor: sol_work/sol_wservs
+- at: '2026-11-18T20:13:39Z'
+  by: noument/mind/domes
+  reason: 'the successor in its address form, as the register carries it for every other retired dome (DOM047: mind/awakening);
+    canon passed the path form sol_work/sol_wservs (T11894)'
+  successor: work/wservs
+id: DOM032
+kind: dissolution
+successor: work/wservs

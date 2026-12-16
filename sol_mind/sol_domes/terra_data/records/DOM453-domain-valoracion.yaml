@@ -1,0 +1,20 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: domain
+concept: valoracion
+address: domain/valoracion
+state: removed
+registered_at: '2026-11-02T21:04:38Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-11-02T21:04:38Z'
+  by: noument/mind/domes
+  state: live
+  reason: Price one property as a maximum, an estimated close and a minimum from comparables the caller supplies, and name
+    the rule that fired.
+- at: '2026-11-13T10:51:02Z'
+  by: noument/mind/domes
+  state: removed
+  reason: 'DEC645 (T11367): moved whole to realstater''s tree by mentor; it continues as realstater/domain/valoracion, registered
+    in her own register'
+id: DOM453

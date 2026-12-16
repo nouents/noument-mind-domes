@@ -1,0 +1,19 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: domain
+concept: busqueda
+address: domain/busqueda
+state: removed
+registered_at: '2026-11-02T21:55:43Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-11-02T21:55:43Z'
+  by: noument/mind/domes
+  state: live
+  reason: Search the public book of one nouserv by the filters a commercial site offers, and withhold a synthetic row.
+- at: '2026-11-13T10:51:03Z'
+  by: noument/mind/domes
+  state: removed
+  reason: 'DEC645 (T11367): moved whole to realstater''s tree by mentor; it continues as realstater/domain/busqueda, registered
+    in her own register'
+id: DOM455

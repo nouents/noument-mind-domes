@@ -1,0 +1,26 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: mind
+concept: profile
+address: mind/profile
+state: removed
+registered_at: '2026-10-31T19:45:14Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-10-31T19:45:14Z'
+  by: noument/mind/domes
+  state: live
+  reason: 'J272 s008: backfill noument''s domes'
+- at: '2026-11-05T19:28:54Z'
+  by: noument/mind/domes
+  reason: 'canon lifecycle: retire'
+  state: retired
+  kind: dissolution
+  successor: mind/awakening
+- at: '2026-11-05T23:26:58Z'
+  by: noument/mind/domes
+  state: removed
+  reason: 'W1801 step 06 (DEC619, DEC621): mind/profile retired, dissolved in all 44 member trees, no consumer left'
+id: DOM047
+kind: dissolution
+successor: mind/awakening

@@ -1,0 +1,756 @@
+{
+  "authority": "DEC215",
+  "closure": [
+    "sol_atmos/sol_dome",
+    "sol_common/sol_ccron",
+    "sol_common/sol_cgit",
+    "sol_common/sol_cmodels",
+    "sol_common/sol_collective",
+    "sol_common/sol_projection"
+  ],
+  "derived_at": "2026-12-16T06:56:23Z",
+  "derived_from": "6b99d709eafffd8432d52384237c974dba37ecbc",
+  "entries": [
+    {
+      "bytes": 11361,
+      "path": "LICENSE",
+      "sha256": "c79a7fea0e3cac04cd43f20e7b648e5a0ff8fa5344e644b0ee09ca1162b62747"
+    },
+    {
+      "bytes": 661,
+      "path": "README.md",
+      "sha256": "4a38eb9faea1940569014cbc86a2f6e488b2cb247c21b8efa314b68f85a422e0"
+    },
+    {
+      "bytes": 248,
+      "path": "SECURITY.md",
+      "sha256": "d3f8c4c9a013fcf5e4140625fe04f36d2712b7b0fb7c5d2b357ceb9f3f2c1f29"
+    },
+    {
+      "bytes": 0,
+      "path": "sol_mind/sol_domes/terra_data/records/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 312,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM001-atmos.yaml",
+      "sha256": "081c0e6cc822033af8424879131fa286152c4b8a4838d515e50557ba024a23e8"
+    },
+    {
+      "bytes": 319,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM002-atmos-dome.yaml",
+      "sha256": "d5dcbc86384100e0c4636993ec2f84e38ddba148ccad5a625b6f5d7908f1df6a"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM003-atmos-reqpack.yaml",
+      "sha256": "c0ea4d1050a6b6bc416082ca1f9c0760ad31220d91e85a3f0956d546ccb24e4c"
+    },
+    {
+      "bytes": 335,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM004-atmos-shellenvpack.yaml",
+      "sha256": "1272ffbc16eba495768539950827cc24b3866825d90232ba0b43b501225c05ee"
+    },
+    {
+      "bytes": 327,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM005-atmos-xsolpack.yaml",
+      "sha256": "24c00a640b16bbcf2b7aeb5d9ebc7a6c51db60f99aeafc3eaa6f974c0ed6783e"
+    },
+    {
+      "bytes": 314,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM006-common.yaml",
+      "sha256": "4ceb4d6410669743a1bf32a09dc905de59d0f44586b80bac06efb0fd256cbb91"
+    },
+    {
+      "bytes": 321,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM007-common-auth.yaml",
+      "sha256": "6e67925bba7785b8f7733a5a03b56abcdea8f0be2ee7ccbfcd9ecfee1f9094d1"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM008-common-axioms.yaml",
+      "sha256": "cc00979f236f4e15ef856c39d6cf09879b8a016fb52a671e9732629bdbea631f"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM009-common-canon.yaml",
+      "sha256": "26e4ea030e87884e446a2434fb0682f8a427a4c9c11aaf37435f5f2545afd234"
+    },
+    {
+      "bytes": 321,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM010-common-ccam.yaml",
+      "sha256": "44c142b594f1b26e0d1f5189ae0797b1a5381ee0403079236e99826eadcba447"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM011-common-ccmds.yaml",
+      "sha256": "10eb6be2b998adf68f9931c2e9e733275e10900241552fbaad5dde8b9914981c"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM012-common-ccomm.yaml",
+      "sha256": "a68da1a92deb4742c305b8ca9ce11bf08d2c295dd006d9d756709f94ee93d196"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM013-common-ccred.yaml",
+      "sha256": "e8a8db3d338b3ba0a2958a68a4500c5f574bc99b72ebc4c561104082cb2f30fa"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM014-common-ccron.yaml",
+      "sha256": "46a06ae62c15c3f8d51683d6d73b19c73012d34d2d7116a2d242a631345594c9"
+    },
+    {
+      "bytes": 321,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM015-common-cgit.yaml",
+      "sha256": "a9a234d9f8ca336557a877f1254908f92e9b61c19e6bf7abafd6bd5ad4ec5b82"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM016-common-cknow.yaml",
+      "sha256": "60d2332660a20a03f29ac5676dff0f611033b25ec46ea82dc6d309f537947c82"
+    },
+    {
+      "bytes": 333,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM017-common-clearnings.yaml",
+      "sha256": "95aa5a66194c757990320794fccc37817628297196202298c4b9d20c30be660b"
+    },
+    {
+      "bytes": 329,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM018-common-clengine.yaml",
+      "sha256": "12df7414ccd263d30188a4b416e1955ccd2756492b68315b33abb74a9af47d82"
+    },
+    {
+      "bytes": 327,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM019-common-cmodels.yaml",
+      "sha256": "fa59500cb713a81118e72829f977f6b6a4cd76f21910daa178ef5012dc6d5b3e"
+    },
+    {
+      "bytes": 333,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM020-common-collective.yaml",
+      "sha256": "26e77dc82022710a651d0799ae23b60c819f13f423e91582bc7c462027c8a7df"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM021-common-cpost.yaml",
+      "sha256": "a776c95cf8a7c5e324085d67d905232aff64f7c34a040f66ac72116152268a02"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM022-common-csess.yaml",
+      "sha256": "6716eb78edc7810471919ec1e1566e19538d33665fd97b0847077221bd249095"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM023-common-cxapi.yaml",
+      "sha256": "98d94553f7c10fe52a80e8658b6d9e54c0a45c72a02fa2dc982d5bf66386d5ae"
+    },
+    {
+      "bytes": 333,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM024-common-directives.yaml",
+      "sha256": "6f80c9a8215eaf494829f1d5c4607cd2014bf9f493170a130409778218d7b880"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM025-common-events.yaml",
+      "sha256": "61dd272b74f6cbe9bd856e26a2d19a7718beae003aa7a33a3b214ab1d6951456"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM026-common-hooks.yaml",
+      "sha256": "a885db1ed5fde33ddbebdf03df4b33beb5ff63656e72f726bab7a181a7b9b6b7"
+    },
+    {
+      "bytes": 329,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM027-common-mediator.yaml",
+      "sha256": "68344d9d0c1a3608f0ab19e581e0894c459262c755327ec4c6ee49888d6a74f5"
+    },
+    {
+      "bytes": 329,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM028-common-ontology.yaml",
+      "sha256": "0d6b280e5cbd2c1eee74b383019e52fbf1fc07e953e778cd40af8acfbd1fe94d"
+    },
+    {
+      "bytes": 327,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM029-common-plugins.yaml",
+      "sha256": "a90751ae75adfc76135f49eee49861362b696bfb2ad47d198b3f39875ac55aa9"
+    },
+    {
+      "bytes": 329,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM030-common-policies.yaml",
+      "sha256": "c548480a0c8cc908051e0d6a827579a523db7fc07a2fe7fc17c25f332eb0e7ee"
+    },
+    {
+      "bytes": 333,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM031-common-projection.yaml",
+      "sha256": "2809961c0d1ef381be96e1aeb25fbea132ed9cb2d66ec14d203283f45400a354"
+    },
+    {
+      "bytes": 801,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM032-common-services.yaml",
+      "sha256": "3d8649f992f224d2eb066f4b0848e19021166d149267542ad049cad07ac94b92"
+    },
+    {
+      "bytes": 329,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM033-common-settings.yaml",
+      "sha256": "42c5f046250c31a8572320c92a485ae7d38d2cac9995de680331666e04744db0"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM034-common-skills.yaml",
+      "sha256": "d457186c2d2923c8fc2cd54c32988778d55002298e3efd8966705ef40a87504c"
+    },
+    {
+      "bytes": 310,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM035-mind.yaml",
+      "sha256": "40f7ca3897993c3b5e42e2fbe02d6c9d6eaa0606d7708943dedaf5ba7483d2cd"
+    },
+    {
+      "bytes": 321,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM036-mind-agents.yaml",
+      "sha256": "cdb16fda49efe5e456fd9f957d4bde1d10385c832f10b1ae039788fd29a31afa"
+    },
+    {
+      "bytes": 483,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM037-mind-autoeval.yaml",
+      "sha256": "146163e6849510c9f4287e28fd82c376c0556cd6fe9f8d506530be3a737a7f42"
+    },
+    {
+      "bytes": 327,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM038-mind-awakening.yaml",
+      "sha256": "4ee1718169c95a3b5d99f9f2d325564300df3d708dbfe6d85bfdb9d3af7612be"
+    },
+    {
+      "bytes": 327,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM039-mind-basemarks.yaml",
+      "sha256": "5c3a08450e4ad4dc3a694c70b3272fce82b5b85156abadce7495207bb4aac697"
+    },
+    {
+      "bytes": 327,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM040-mind-decisions.yaml",
+      "sha256": "5434581d25d6c4529e3c4e2a7868e5ada59a2e8ecb514eb85d2e19f5eaa17916"
+    },
+    {
+      "bytes": 319,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM041-mind-domes.yaml",
+      "sha256": "4f85dded45c96c0e2dd8ab2572fc098df1ab16e98598cf6a36c27a9cc2257675"
+    },
+    {
+      "bytes": 319,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM042-mind-hooks.yaml",
+      "sha256": "b62f14312bc744f6dc7aac5f11f92ac7a3f9f0d90ed2532d7ee43fc5ec04316a"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM043-mind-identity.yaml",
+      "sha256": "71fb0f449393ed05a7cd4b4437adfe7fed8703d2c4a90e794c490c842dcbed92"
+    },
+    {
+      "bytes": 327,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM044-mind-learnings.yaml",
+      "sha256": "17f59e0a0d087ee0c1dea1cac29a960c9b5a91142de2873eee83f39beb20463b"
+    },
+    {
+      "bytes": 319,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM045-mind-mcron.yaml",
+      "sha256": "cc64ad5af2f81b23caf0f2f27afbb21c7099fc398b92e3cf88bce17493eb1a84"
+    },
+    {
+      "bytes": 473,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM046-mind-mindset.yaml",
+      "sha256": "d135e4c1c749b02fb451c123fdbe1f90c900e4f505a51ac3779f68f9d82172d6"
+    },
+    {
+      "bytes": 713,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM047-mind-profile.yaml",
+      "sha256": "0d82526e9b2929fdb9b3185b9246427f658c14c4bf64e1637e5c7ecd79b88b92"
+    },
+    {
+      "bytes": 321,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM048-mind-skills.yaml",
+      "sha256": "3f91ca88fcca941f6a2698afd466981b4fe7037e3fce2b8390733dd95f504811"
+    },
+    {
+      "bytes": 310,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM049-work.yaml",
+      "sha256": "4a1f5a4944e115a70412b187b6835715d5b9a1b6e9fdf48c2efea8ae3888abbe"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM050-work-context.yaml",
+      "sha256": "15f68d31a893260c86fa797040dc38f9b63595aac23dff30b674dbc8540682de"
+    },
+    {
+      "bytes": 319,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM051-work-flows.yaml",
+      "sha256": "f43b82a78a1c4500c62df3c825f7d085e5d237afff87a41092bae2264e7a4f0c"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM052-work-messages.yaml",
+      "sha256": "61ed9ed99c8ac3bc336dcd38a4260bb2ff631d7c2c09f455c1188591c199995c"
+    },
+    {
+      "bytes": 319,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM053-work-notes.yaml",
+      "sha256": "07f28ca1244398bb0d5bdd1b9f90138187fff146e4212268ee9237a6ac005dc9"
+    },
+    {
+      "bytes": 319,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM054-work-posts.yaml",
+      "sha256": "48c1dcfde9dacbf3164fac76e1a959f47a4ff5489428b02a656f10f1915bc252"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM055-work-projects.yaml",
+      "sha256": "f32bb2e3cd0aefdcec50f5894701f6649acc294384df80d7cf5810955193bf27"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM056-work-proving.yaml",
+      "sha256": "615368509a5a32802ce513ed01a17f5036cd2e964913dbddb23263af7244a432"
+    },
+    {
+      "bytes": 317,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM057-work-reqs.yaml",
+      "sha256": "5422400b6d4d492afbda5f9357a232f57540e34df8eef4664262b693909e2c37"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM058-work-sessions.yaml",
+      "sha256": "3bdb769f2110aa57d62046a72f38fa3983b2a9b5bb658672c99cef583d6343f2"
+    },
+    {
+      "bytes": 317,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM059-work-sign.yaml",
+      "sha256": "4ddb06b36dbff4e8e17c5d2fc629a6e33fa61a7589b0cc4de2e5f0708e239cde"
+    },
+    {
+      "bytes": 319,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM060-work-tasks.yaml",
+      "sha256": "6f2913167085471858d1953cfb97eaffa9c28beaaec737d05fa83e1f7c68d6df"
+    },
+    {
+      "bytes": 319,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM061-work-wconv.yaml",
+      "sha256": "28a67c713a8deba1955f26d98fa0e0092b91c7413b32357e2d3a77003663767e"
+    },
+    {
+      "bytes": 319,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM062-work-wcron.yaml",
+      "sha256": "44da13ca4b785011224cc9669e68a2efcbb11f6456f76ad862ec4867d6893448"
+    },
+    {
+      "bytes": 314,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM063-domain.yaml",
+      "sha256": "52edace531990429735c1c7d21c31a172582eae75d30594559e8ca5767716c59"
+    },
+    {
+      "bytes": 317,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM064-domain-ag.yaml",
+      "sha256": "4df20c51135ee1af229a5dc36b58553e316bc1f3446e2672aa9198f9b8832c7f"
+    },
+    {
+      "bytes": 329,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM065-domain-artifact.yaml",
+      "sha256": "7441555c827e599cd2e769df2a36cae0e3ad2d60b29fd366909fadde015517df"
+    },
+    {
+      "bytes": 331,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM066-domain-assurance.yaml",
+      "sha256": "ba0c9ed5ab047bf09da6f8d0a1dbfee8743fe7995de70fed9916f254b3f892b4"
+    },
+    {
+      "bytes": 321,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM067-domain-aula.yaml",
+      "sha256": "cbb7d24dea78df05e0d8388127b44911fba0725a91690f97e46dc4fb7fc53a00"
+    },
+    {
+      "bytes": 331,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM068-domain-bootstrap.yaml",
+      "sha256": "8d5c9d97bc0161bc511f73c4be0026a7150f95c534dcf75da47d19fca1184bb0"
+    },
+    {
+      "bytes": 333,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM069-domain-capability.yaml",
+      "sha256": "d8ef718122fc77d714dd372ab0c5ebb63094e064cfdab2daefff1aa98b12fcdd"
+    },
+    {
+      "bytes": 321,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM070-domain-ccgw.yaml",
+      "sha256": "d16ecd92fb584ce0fb68da5fc8f783bb49bb94a324e340f6a2fe51d1555995fc"
+    },
+    {
+      "bytes": 335,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM071-domain-controlroom.yaml",
+      "sha256": "6283a7c400c2d152c70a0477b23ad619241f4dd55b75dee11a8d71ccabff506c"
+    },
+    {
+      "bytes": 329,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM072-domain-finetune.yaml",
+      "sha256": "0ceb21f84ed554a0dfde9ed4643cbca0af64eb461b7bdac5612b1d6159d9a483"
+    },
+    {
+      "bytes": 331,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM073-domain-framework.yaml",
+      "sha256": "65754fceb73f5083fc8eac1c836ee5711e36b944f877141a52ca0ad500297ae1"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM074-domain-ghcli.yaml",
+      "sha256": "bc4e9a559f0871cbb717090cc0b5926e60277c1828897711ad2f8e23620c8fc8"
+    },
+    {
+      "bytes": 329,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM075-domain-imprints.yaml",
+      "sha256": "514193a79369a6e835b5efc73d48ad06862a29ade7727d3aebc95acd67160198"
+    },
+    {
+      "bytes": 323,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM076-domain-iteam.yaml",
+      "sha256": "043e084373a656902b78f9c72d83d05a3facaa967a14059ce74594949db43795"
+    },
+    {
+      "bytes": 327,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM077-domain-knowmem.yaml",
+      "sha256": "26fb9ef49415eeb8aa053455034e5fe8372d60bdec852d150652840b323e794f"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM078-domain-mentor.yaml",
+      "sha256": "6bad80e761dc6c66423e33ba8a028062da734c09cb2e16f3fb0bf184d6a78b5f"
+    },
+    {
+      "bytes": 335,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM079-domain-methodology.yaml",
+      "sha256": "ef908c70322dcdc86552b955e8f707beecd21d3211bf4a0b4d5a4226ce705044"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM080-domain-noumap.yaml",
+      "sha256": "d6cd64c067139d6c59404e7eaa3410843cdbec60ece476361853f25744dc79bd"
+    },
+    {
+      "bytes": 327,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM081-domain-plugins.yaml",
+      "sha256": "5aeccfd25f578558d2b5be522cc664bb627a514964b65ce1bb2f749c6ab52e77"
+    },
+    {
+      "bytes": 327,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM082-domain-qmodels.yaml",
+      "sha256": "7c87f47985571af1ad4bbbaed39bc16fbf454e03f83de11584f5ec71bd8910f8"
+    },
+    {
+      "bytes": 335,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM083-domain-scenography.yaml",
+      "sha256": "bd5934c1b7990ee9dcf9ec63b0262caa4baa17e62b238856cc1a2fd577173e3b"
+    },
+    {
+      "bytes": 331,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM084-domain-signature.yaml",
+      "sha256": "24ef9d172508aa595b1372adf564e343bdd4f92f4a0d369cb61db8eeade02457"
+    },
+    {
+      "bytes": 312,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM085-bodig.yaml",
+      "sha256": "0fdb97110a1351b0160b6ef80aff238bc6d75ecb292311d700edffbeef8cac92"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM086-bodig-visuals.yaml",
+      "sha256": "5de34f47f700bbc84af280a6394c0b863887442fe0340a88769e462b9ee68363"
+    },
+    {
+      "bytes": 325,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM087-bodig-voicing.yaml",
+      "sha256": "e243ae9d7714231244d8a610c7279a2e858a5abe8db4efc0a1ac3a712279ca19"
+    },
+    {
+      "bytes": 409,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM088-common-encyclopedia.yaml",
+      "sha256": "0b3c3109505e95652bfe722bd583e331c45e195dceaded63d4bc7e27c65aedff"
+    },
+    {
+      "bytes": 378,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM089-common-cmail.yaml",
+      "sha256": "f8efa44c0720b8ab32aa45b9c40442df572452b9635f106fae5c26ef82f0f449"
+    },
+    {
+      "bytes": 379,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM090-common-qmodels.yaml",
+      "sha256": "369b2fa7f0ceb5dee883b8ee0f5ecac21ee457790401cb0b8147f08a669fd2de"
+    },
+    {
+      "bytes": 389,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM091-common-dispositions.yaml",
+      "sha256": "4246eb1b6288f6ac73fbb227a6130011444cd26fcfa0da9d1265621498ec85c8"
+    },
+    {
+      "bytes": 380,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM092-common-resol.yaml",
+      "sha256": "e46fa3c31e2ec2e8c76bb534d4e8ca607cc80a2f63e95b7f6b23fafb0fe47b47"
+    },
+    {
+      "bytes": 373,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM093-common-scmds.yaml",
+      "sha256": "ed8e592b8746405d7bed9df362b3e0600afdf8f4701b0a1c4f9dc409fc465250"
+    },
+    {
+      "bytes": 381,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM094-common-publish.yaml",
+      "sha256": "7c6ae5198a5176fa71b83c1fdc4786289ba8deaa4ddee6f1634283dbc25c0d3d"
+    },
+    {
+      "bytes": 376,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM095-common-persist.yaml",
+      "sha256": "3ff512ea31bf79d80b1c0d86346102a600ccf85e2a3821f057fce9cb2984150a"
+    },
+    {
+      "bytes": 382,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM096-common-gelernt.yaml",
+      "sha256": "fae7df8b40508dd894ddadfb06bca251d9741ebcc9d809591448a0f31a2ef4d5"
+    },
+    {
+      "bytes": 383,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM097-common-credaction.yaml",
+      "sha256": "c8144dac10e20d1e003aa42fa11f36f9a72db3ba3dc48c5fd8d5878c03c9d2cf"
+    },
+    {
+      "bytes": 377,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM098-common-proving.yaml",
+      "sha256": "d469739bea8d3ce8e6acd62123a632847b97c7c066fe77ecd0ca04ec6f82c3ed"
+    },
+    {
+      "bytes": 385,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM099-common-locus.yaml",
+      "sha256": "4da728026e81a0bc8e5a05b45bf155c4882d9a60e34716feff19fe14c9aa8e0c"
+    },
+    {
+      "bytes": 384,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM100-common-claims.yaml",
+      "sha256": "ebf55daca4183294b5ecfb0503006fbc29708c6a82fa398a52fde9f5cfe47f24"
+    },
+    {
+      "bytes": 372,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM101-mind-teaming.yaml",
+      "sha256": "cfad9c8638435d777eb70b0a2c3c443ed9070f40b33a63c06ffcd149c97c91cc"
+    },
+    {
+      "bytes": 377,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM102-work-wserv.yaml",
+      "sha256": "2c6dc7429cae65a6d8789be144f40c1d74af851f5f08018bd9524c93e3721ee2"
+    },
+    {
+      "bytes": 375,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM103-work-workflows.yaml",
+      "sha256": "08389620a8b4b52e7aabc01e11ce9df31c373ae978c4316df241b972e3b3c7d6"
+    },
+    {
+      "bytes": 380,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM104-work-crons.yaml",
+      "sha256": "0e3e2c3616d5a8d10b64e992e8d4461091195ec7c5bec2182f7600ea91edabc5"
+    },
+    {
+      "bytes": 382,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM105-common-rhythms.yaml",
+      "sha256": "96efe19451a357e706b95b6d261cd7eb72e77b2442fc1af75f97151e5cfde0be"
+    },
+    {
+      "bytes": 378,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM106-domain-ncron.yaml",
+      "sha256": "415212d5c08fa4cf651ff3878861dceeec835be45650791e5027708cfd8f67bb"
+    },
+    {
+      "bytes": 625,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM447-domain-finca.yaml",
+      "sha256": "828adb7dc1344525c8e822346e961e19711f6ff62ac8d30c7def722099b26a2c"
+    },
+    {
+      "bytes": 611,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM448-domain-mandato.yaml",
+      "sha256": "4a0c7a26dcb62eea26373c856e2075a0aeae6fbb854f624a48e657bc90491cbf"
+    },
+    {
+      "bytes": 592,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM449-domain-anuncio.yaml",
+      "sha256": "3a6d9224214cc2934c6aad50fd232975cfb5f0a923d4510b683d0628837714cb"
+    },
+    {
+      "bytes": 631,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM450-domain-demanda.yaml",
+      "sha256": "6a032ff865f46fff1d88bda08a8758dabbe084cff5686ff211a3d09e36fd7594"
+    },
+    {
+      "bytes": 610,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM451-domain-visita.yaml",
+      "sha256": "2b5b868f3835b7bc14eeae54e6899ec0892d52c24fba2015725b5d730d086ce6"
+    },
+    {
+      "bytes": 613,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM452-domain-operacion.yaml",
+      "sha256": "cfbafae94ca4ccdedcef386b8b00990d14c529258d58bbb59e4c07344b8b7e8c"
+    },
+    {
+      "bytes": 661,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM453-domain-valoracion.yaml",
+      "sha256": "8834bc90c8a1492dce8aac102b8199bdc932af10b7d3d050c59b86860495fe20"
+    },
+    {
+      "bytes": 618,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM454-domain-mercado.yaml",
+      "sha256": "a9ffe3082e6c1be38b0958bdaaec24d2dc667f57db1882200a069d036452e301"
+    },
+    {
+      "bytes": 626,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM455-domain-busqueda.yaml",
+      "sha256": "67d957b25ead1d9399e42f15648875e1415adbf039f91a2cf8f101d05501b099"
+    },
+    {
+      "bytes": 613,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM456-domain-ficha.yaml",
+      "sha256": "4d5ff1e2d6897dae992e35e60ccf3534149339c08421683dbfb6e793ee648850"
+    },
+    {
+      "bytes": 618,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM457-domain-consulta.yaml",
+      "sha256": "c98609244ff6062570ab074670256294f830233f0b6e0578c3391feb21171649"
+    },
+    {
+      "bytes": 621,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM458-domain-cuenta.yaml",
+      "sha256": "c00c9f5e23eb791551b3ea04a9ef5fca7059ed6cee3a60de860d0008f4cfcc57"
+    },
+    {
+      "bytes": 606,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM459-domain-sitio.yaml",
+      "sha256": "443f7d023987fe596f685b32eb002b098391c47b101ca0302c70ab639e7d9932"
+    },
+    {
+      "bytes": 434,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM460-domain-intercomm.yaml",
+      "sha256": "209f9d7c21e181123621056f31f7e2c2d8ddec7523d5e702ad2abd1a00acab0f"
+    },
+    {
+      "bytes": 291,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM462-work-wcred.yaml",
+      "sha256": "263a09f9eb646a4a575be90ee371dd667953e21e7d817f0fcdb219d291fec63e"
+    },
+    {
+      "bytes": 434,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM463-work-aulas.yaml",
+      "sha256": "089caa87b2315e33391015ac8774feed35e24ef4fce053136302cc1f290dc34e"
+    },
+    {
+      "bytes": 419,
+      "path": "sol_mind/sol_domes/terra_data/records/DOM488-work-wservs.yaml",
+      "sha256": "36f16419de0bf31f3e2f596a2a708922a49cc26089ef996be0b8b7724f45b5df"
+    },
+    {
+      "bytes": 124908,
+      "path": "sol_mind/sol_domes/terra_logic/do.py",
+      "sha256": "de0bb669e9be730ef29ed4708e1c77946e2afc729b23fe630790c3cc24aeda77"
+    },
+    {
+      "bytes": 0,
+      "path": "sol_mind/sol_domes/terra_logic/lib/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3567,
+      "path": "sol_mind/sol_domes/terra_logic/meta.json",
+      "sha256": "574bd16d4f06955345aa648cec265f06ed765909bbddf18040874550237070bc"
+    },
+    {
+      "bytes": 3246,
+      "path": "sol_mind/sol_domes/terra_logic/schemas/dom.schema.yaml",
+      "sha256": "0dac8244a2a2b44d4a764310231b5e42e7e5bc48b961646846d2d31a35f03b03"
+    },
+    {
+      "bytes": 0,
+      "path": "sol_mind/sol_domes/terra_logic/scripts/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3224,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_dec717_dom032_retired.py",
+      "sha256": "c89b54f0821c5d1cf0fca1436ca6814a239856efbecb6a8bc879b2e5d13caa90"
+    },
+    {
+      "bytes": 7680,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_dom_fullpath.py",
+      "sha256": "8410a6d1761bc724e3caad019531b90bd9ad4f5e737aa67bb5e33f0a20fd93cc"
+    },
+    {
+      "bytes": 17582,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_dom_register.py",
+      "sha256": "282e82aa42d28160808eea590282246774449ad5e72dd6fb597c9e336b2299a3"
+    },
+    {
+      "bytes": 2791,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_dom_retire.py",
+      "sha256": "71b936a9d98a54d3040db1ed4723c67b524cea9fbff5c4b2ac8536442296793d"
+    },
+    {
+      "bytes": 6091,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_dom_trial.py",
+      "sha256": "75a9f19c99efd868f06d0a64db29cb48a87bd3cbc6e352535208f41ddd44d985"
+    },
+    {
+      "bytes": 1833,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_j288_a_renamed_dome_is_recorded.py",
+      "sha256": "31373bf06bed1047796e0ceff14aea9058de502ec6b46dfb882f1b15a0d6fe4a"
+    },
+    {
+      "bytes": 4127,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_t10658_phrase.py",
+      "sha256": "54c948b06ec1d4360ab300dc4c3826104f405c36e3846ba58009a7e649779f4f"
+    },
+    {
+      "bytes": 1436,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_t10880_sentence_is_a_phrase.py",
+      "sha256": "93f5d03763d499108bebd7a5168295db06d8f909c462261ed7d1d8f11f8c53a0"
+    },
+    {
+      "bytes": 5140,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_t10882_phrase_props_are_checked.py",
+      "sha256": "815c2034b010381c4e3b42ed7d9e4fe7d2fdc73e35d6845554fcc8638489124b"
+    },
+    {
+      "bytes": 800,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_t12052_dom_retire_consent.py",
+      "sha256": "356a545ee9a166ebafbf2e748ba9cf025a235c0790eaf9c2dff8914463a2bfbd"
+    },
+    {
+      "bytes": 5483,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_t12533_lifecycle_judges_every_mutating_canon_verb.py",
+      "sha256": "8e0805817ee4f90266ea28a67b7356589bc369fd70f8909f257a8f2c2c70fa1f"
+    },
+    {
+      "bytes": 22313,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_t12913_switchover_sentences.py",
+      "sha256": "f83ef074880bbacf2163b6443075f2b36c66a4d5e683cfc68781f673cb845f38"
+    },
+    {
+      "bytes": 5991,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_t14154_dome_name_rule_is_belts.py",
+      "sha256": "08a5bd5d327eb3d453e1133a08b7c2e7e45a23ce01e7a713a5e6afa68effe434"
+    }
+  ],
+  "exclusions": null,
+  "kind": "dome",
+  "license": {
+    "content": "CC BY 4.0",
+    "logic": "Apache-2.0",
+    "ruled": "operator 2026-09-01 (POL033; DEC093 decision 1)"
+  },
+  "paths": [
+    "sol_mind/sol_domes"
+  ],
+  "pubset": "noument-mind-domes",
+  "repository": "https://github.com/nouents/noument-mind-domes",
+  "selection_sha256": "fe0411055e99cca0296ab1fc4aa1ebd1f4a4c1c4ef84d435b6ca76256b6dff84",
+  "symlink_disposition": "none permitted outside the candidate (POL012)",
+  "tree_sha256": "682593a55e802e784685c85663e3e4fd4ca0e4f53bb66d8d4365a41b9bce7597",
+  "unit": []
+}

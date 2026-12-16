@@ -1,0 +1,101 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://solar.local/schemas/mind/dom.schema.yaml
+title: DOM record
+description: >-
+  The registration of one dome: its solar-wide id, where it lives, and its state (DEC579, DEC580). A record holds identity
+  and state only. The dome's class, holders and verbs are derived from the matrix and the disk, never stored here.
+  dom.create and dom.update refuse a record that fails this schema; dom.check reads every record against it.
+type: object
+additionalProperties: false
+required:
+- schema
+- id
+- home
+- dimension
+- concept
+- address
+- state
+- registered_at
+- registered_by
+- history
+properties:
+  schema:
+    type: string
+    enum:
+    - mind.domes.dom.record.v1
+  id:
+    type: string
+    pattern: '^DOM\d{3,6}$'
+    description: Absolute across the collective and never recycled (POL028 ruling Q2, DEC566).
+  home:
+    type: string
+    pattern: '^[a-z0-9][a-z0-9-]*$'
+    description: The ment whose tree really holds the logic. The record lives in her data.
+  dimension:
+    type: string
+    pattern: '^[a-z]+$'
+  concept:
+    type: string
+    pattern: '^([a-z0-9_]+)?$'
+    description: Empty for a dimension's own dome.
+  address:
+    type: string
+    pattern: '^[a-z]+(/[a-z0-9_]+)?$'
+    description: <dim>/<concept>, or <dim> for a dimension's own dome. The ment is not part of it.
+  state:
+    type: string
+    enum:
+    - live
+    - inert
+    - retired
+    - removed
+    description: >-
+      live: the dome runs. inert: a do.py is there and it answers no verbs when asked (the generated shape stubs, and scripts
+      that are not domes); no phrase can be made from it, and it becomes live when it answers. retired: canon's state between live and removable, from the matrix's retired_domes.
+      removed: gone from the disk, with its id still spent.
+  kind:
+    type: string
+    enum:
+    - dissolution
+    - rename
+    description: How a retired dome ended, as the matrix's retired_domes says.
+  successor:
+    type: string
+  past_addresses:
+    type: array
+    items:
+      type: string
+  registered_at:
+    type: string
+  registered_by:
+    type: string
+  history:
+    type: array
+    items:
+      type: object
+x-conditions:
+  doc: >-
+    The conditions per dimension and entanglement (DEC580 ruling 6), read by dom.check. They key on the entanglement class,
+    which is computed from the matrix's facet rows, so no dimension is listed here by hand. A dimension belongs to a class
+    by its signature. A test goes red if these classes and the matrix's stop matching.
+  dome:
+    sharie:
+      home: canon_source
+      other_logic: same_file
+      data: shared
+      means: one tree for the whole dimension; every holder's path resolves to the same file
+    genie:
+      home: canon_source
+      other_logic: same_file
+      data: local
+      means: real logic at the owner, a symlink at every other ment, and each ment's data her own
+    indie:
+      home: holder
+      other_logic: independent
+      data: local
+      means: real logic at its home ment; a same-named dome at another ment is another dome with its own id
+  controller:
+    all:
+      home: canon_source
+      other_logic: same_file
+      means: a dimension's own dome, which is entangled in every class

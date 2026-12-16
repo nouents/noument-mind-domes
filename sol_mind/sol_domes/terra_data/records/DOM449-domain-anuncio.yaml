@@ -1,0 +1,19 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: domain
+concept: anuncio
+address: domain/anuncio
+state: removed
+registered_at: '2026-11-02T21:04:28Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-11-02T21:04:28Z'
+  by: noument/mind/domes
+  state: live
+  reason: Draft and check one listing of one property for one operation on one channel.
+- at: '2026-11-13T10:51:00Z'
+  by: noument/mind/domes
+  state: removed
+  reason: 'DEC645 (T11367): moved whole to realstater''s tree by mentor; it continues as realstater/domain/anuncio, registered
+    in her own register'
+id: DOM449

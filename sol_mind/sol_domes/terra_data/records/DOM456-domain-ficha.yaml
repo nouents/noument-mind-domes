@@ -1,0 +1,19 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: domain
+concept: ficha
+address: domain/ficha
+state: removed
+registered_at: '2026-11-02T21:55:50Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-11-02T21:55:50Z'
+  by: noument/mind/domes
+  state: live
+  reason: Project one checked listing as the public page of the NousAI site, and hide what a visitor must not see.
+- at: '2026-11-13T10:51:03Z'
+  by: noument/mind/domes
+  state: removed
+  reason: 'DEC645 (T11367): moved whole to realstater''s tree by mentor; it continues as realstater/domain/ficha, registered
+    in her own register'
+id: DOM456

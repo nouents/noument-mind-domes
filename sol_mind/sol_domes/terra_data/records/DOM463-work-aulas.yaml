@@ -1,0 +1,15 @@
+schema: mind.domes.dom.record.v1
+home: noument
+dimension: work
+concept: aulas
+address: work/aulas
+state: live
+registered_at: '2026-11-08T20:31:26Z'
+registered_by: noument/mind/domes
+history:
+- at: '2026-11-08T20:31:26Z'
+  by: noument/mind/domes
+  state: live
+  reason: 'T10946: the operator, 2026-11-08 -- aulas are data in work/aulas; the dome exists through canon.matrix.dome.add
+    (4cbc64f17) and its logic is landed'
+id: DOM463
