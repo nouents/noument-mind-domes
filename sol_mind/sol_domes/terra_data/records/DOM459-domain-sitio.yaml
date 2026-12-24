@@ -10,7 +10,7 @@ history:
 - at: '2026-11-02T21:55:58Z'
   by: noument/mind/domes
   state: live
-  reason: Compose the NousAI commercial site and report whether it can be opened. This dome cannot open it.
+  reason: Compose a commercial site and report whether it can be opened. This dome cannot open it.
 - at: '2026-11-13T10:51:05Z'
   by: noument/mind/domes
   state: removed

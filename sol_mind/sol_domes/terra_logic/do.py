@@ -104,6 +104,9 @@ def validate_record(rec: Any, schema: Dict[str, Any]) -> List[str]:
 
 # ---- canon, asked from source: the matrix is canon's, so nothing about it is restated here ------------------------------
 
+CANON_RESOLVER_REL = "sol_common/sol_canon/terra_logic/lib/matrix/resolve.py"
+
+
 def _load_canon(root: Path, rel: str, name: str):
     path = root / "sol_common/sol_canon/terra_logic/lib" / rel
     spec = importlib.util.spec_from_file_location(name, path)
@@ -678,6 +681,9 @@ def retired_row(row: Dict[str, Any]) -> Dict[str, Any]:
 def find_record(root: Path, wanted: str, *, solar: bool = True) -> Optional[Dict[str, Any]]:
     """A record by DOM id, by full path (ONT360), or by belt: <dim>/<concept> at this ment, or <ment>/<dim>/<concept> anywhere."""
     entries = read_solar_records(root.parent) if solar else read_records(root)
+    published = solar and not (root / "sol_work").is_dir()
+    if published:       # T1003795: a published copy is no mentspace (no sol_work), so the census of them passes it by
+        entries = read_records(root) + entries
     wanted = wanted.strip()
     if "sol_" in wanted or wanted.startswith("/") or wanted.split("/")[0] == root.parent.name:
         try:
@@ -693,7 +699,7 @@ def find_record(root: Path, wanted: str, *, solar: bool = True) -> Optional[Dict
             if int(e["file_id"][len(PREFIX):]) == n:
                 return e
         return None
-    if len(parts) == 3 or (len(parts) == 2 and not (root / f"sol_{parts[0]}").is_dir()):
+    if len(parts) == 3 or (len(parts) == 2 and not published and not (root / f"sol_{parts[0]}").is_dir()):
         ment, address = parts[0], "/".join(parts[1:])
     else:
         address = wanted
@@ -929,7 +935,7 @@ def tcp_open(port: int, timeout: float = 1.0) -> bool:
 def netstat_listeners(port: int, text: Optional[str] = None) -> Optional[List[int]]:
     """The pids LISTENing on the port, from `netstat -anv -p tcp`, whose process column names every account's listener.
     lsof is not used: without root it sees only the caller's own processes, so another account's listener came back
-    empty and read 'silent' (solarient's measure, 2026-11-24, port 8093). None when netstat could not be read. A listener
+    empty and read 'silent' (solarient's measure, 2026-11-24). None when netstat could not be read. A listener
     whose pid column is unreadable is kept as pid 0, so it still counts as a listener."""
     if text is None:
         try:
@@ -1041,7 +1047,7 @@ def process_parents() -> Dict[int, int]:
 
 def descends_from(pid: int, ancestors: Iterable[int], parents: Optional[Dict[int, int]] = None) -> bool:
     """The pid is one of the ancestors or a descendant of one: a unit's job pid is its launcher, and the service it runs
-    is a child (measured on Solar Quest 2026-11-24: unit 595, health names 5000)."""
+    is a child (measured on a live service 2026-11-24: unit 595, health names 5000)."""
     parents = process_parents() if parents is None else parents
     wanted, cur, seen = set(ancestors), pid, set()
     while cur and cur not in seen:
@@ -1075,7 +1081,7 @@ def unit_frames(label: str, roots: Iterable[Path] = ()) -> Dict[str, Any]:
                 list(d.iterdir())
             except PermissionError:
                 unreadable.append(str(d))
-    for root in roots:                       # a plist kept in a ment's own _state (solarient/_state/noumenica/launchd/<label>.plist)
+    for root in roots:                       # a plist kept in a ment's own _state (<ment>/_state/<product>/launchd/<label>.plist)
         try:
             for p in sorted(Path(root).glob(f"_state/**/launchd/{label}.plist")):
                 frames.append({"frame": f"{root}/_state", "path": str(p)})
@@ -1107,7 +1113,7 @@ def unit_frames(label: str, roots: Iterable[Path] = ()) -> Dict[str, Any]:
 def unit_process_pids(plists: Iterable[str], table: Dict[int, Dict[str, Any]]) -> Tuple[List[int], bool]:
     """(pids, read): the processes whose argv ENDS WITH the plist's ProgramArguments, any account's, from the process table.
     read is False when no plist could be read -- then an empty list says nothing (solarient E3: 3645 is
-    ai.solarient.noumenica-8092's, 97400 is ai.solarient.papyrus-8091's)."""
+    one unit's, 97400 is another unit's)."""
     import plistlib
     pids: set = set()
     read = False
@@ -1283,6 +1289,12 @@ class SolDomesHandlers:
         if entry is None:
             return Dome.fail(f"dom.show: no record for {wanted!r}")
         rec = entry["record"]
+        if not (self.root / CANON_RESOLVER_REL).is_file():
+            # T1003795: a published copy ships the records, not canon. The record is shown; what is derived from canon
+            # and from the disk of the workspace is said to be unread, never guessed.
+            return Dome.ok(f"dom.show {rec.get('id')}: {rec.get('home')}/{rec.get('address')}, {rec.get('state')}",
+                           {"record": rec, "path": entry["path"], "derived": None,
+                            "derived_unread": f"{CANON_RESOLVER_REL} is not here: this copy holds the records alone"})
         view = matrix_view(self.root)
         row = census(self.root.parent, view["dimensions"]).get(f"{rec.get('home')}:{rec.get('address')}") or {}
         return Dome.ok(f"dom.show {rec.get('id')}: {rec.get('home')}/{rec.get('address')}, {rec.get('state')}",

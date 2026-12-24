@@ -102,6 +102,27 @@
           "--format=json"
         ],
         "expect_exit": 0
+      },
+      {
+        "name": "dom.list",
+        "argv": [
+          "sol_mind/sol_domes/terra_logic/do.py",
+          "-x",
+          "dom.list",
+          "--format=json"
+        ],
+        "expect_exit": 0
+      },
+      {
+        "name": "dom.show",
+        "argv": [
+          "sol_mind/sol_domes/terra_logic/do.py",
+          "-x",
+          "dom.show",
+          "--dom=DOM041",
+          "--format=json"
+        ],
+        "expect_exit": 0
       }
     ]
   }

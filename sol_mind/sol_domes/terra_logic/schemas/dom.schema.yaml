@@ -1,5 +1,5 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-$id: https://solar.local/schemas/mind/dom.schema.yaml
+$id: schemas/mind/dom.schema.yaml
 title: DOM record
 description: >-
   The registration of one dome: its solar-wide id, where it lives, and its state (DEC579, DEC580). A record holds identity

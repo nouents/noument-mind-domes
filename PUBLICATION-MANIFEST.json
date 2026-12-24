@@ -8,8 +8,8 @@
     "sol_common/sol_collective",
     "sol_common/sol_projection"
   ],
-  "derived_at": "2026-12-16T06:56:23Z",
-  "derived_from": "6b99d709eafffd8432d52384237c974dba37ecbc",
+  "derived_at": "2026-12-24T18:02:33Z",
+  "derived_from": "1c00c6895d25cee18b9c0e2ff5979b24cbe4fb05",
   "entries": [
     {
       "bytes": 11361,
@@ -17,9 +17,9 @@
       "sha256": "c79a7fea0e3cac04cd43f20e7b648e5a0ff8fa5344e644b0ee09ca1162b62747"
     },
     {
-      "bytes": 661,
+      "bytes": 3199,
       "path": "README.md",
-      "sha256": "4a38eb9faea1940569014cbc86a2f6e488b2cb247c21b8efa314b68f85a422e0"
+      "sha256": "571c26a7c8516322fc114c788b98e06ef486448ca9464f9248f5430607875204"
     },
     {
       "bytes": 248,
@@ -607,9 +607,9 @@
       "sha256": "67d957b25ead1d9399e42f15648875e1415adbf039f91a2cf8f101d05501b099"
     },
     {
-      "bytes": 613,
+      "bytes": 615,
       "path": "sol_mind/sol_domes/terra_data/records/DOM456-domain-ficha.yaml",
-      "sha256": "4d5ff1e2d6897dae992e35e60ccf3534149339c08421683dbfb6e793ee648850"
+      "sha256": "def71aa75f9fb7dd203ad858b47e8ed0f1d27532b2946a4bbc3323e20d15c6fa"
     },
     {
       "bytes": 618,
@@ -622,9 +622,9 @@
       "sha256": "c00c9f5e23eb791551b3ea04a9ef5fca7059ed6cee3a60de860d0008f4cfcc57"
     },
     {
-      "bytes": 606,
+      "bytes": 597,
       "path": "sol_mind/sol_domes/terra_data/records/DOM459-domain-sitio.yaml",
-      "sha256": "443f7d023987fe596f685b32eb002b098391c47b101ca0302c70ab639e7d9932"
+      "sha256": "4c7bcf028e3fcf295fa143c51027f43539bc540ba1bbe29f1ad9100c0976a480"
     },
     {
       "bytes": 434,
@@ -647,9 +647,9 @@
       "sha256": "36f16419de0bf31f3e2f596a2a708922a49cc26089ef996be0b8b7724f45b5df"
     },
     {
-      "bytes": 124908,
+      "bytes": 125770,
       "path": "sol_mind/sol_domes/terra_logic/do.py",
-      "sha256": "de0bb669e9be730ef29ed4708e1c77946e2afc729b23fe630790c3cc24aeda77"
+      "sha256": "711d087f5153de2f6862821b3112ca9d7f588f0afa6e38ed244d6ae4674403b9"
     },
     {
       "bytes": 0,
@@ -657,14 +657,14 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 3567,
+      "bytes": 4019,
       "path": "sol_mind/sol_domes/terra_logic/meta.json",
-      "sha256": "574bd16d4f06955345aa648cec265f06ed765909bbddf18040874550237070bc"
+      "sha256": "80b70a392e7e75c6e3f13db312d3b5f3be5b601b37d00d759af88eb4eaab0819"
     },
     {
-      "bytes": 3246,
+      "bytes": 3226,
       "path": "sol_mind/sol_domes/terra_logic/schemas/dom.schema.yaml",
-      "sha256": "0dac8244a2a2b44d4a764310231b5e42e7e5bc48b961646846d2d31a35f03b03"
+      "sha256": "143f94fb84a5691cb81bda813d092930414a94bc998428236700674f3452c612"
     },
     {
       "bytes": 0,
@@ -700,6 +700,11 @@
       "bytes": 1833,
       "path": "sol_mind/sol_domes/terra_logic/tests/test_j288_a_renamed_dome_is_recorded.py",
       "sha256": "31373bf06bed1047796e0ceff14aea9058de502ec6b46dfb882f1b15a0d6fe4a"
+    },
+    {
+      "bytes": 2834,
+      "path": "sol_mind/sol_domes/terra_logic/tests/test_t1003795_a_published_copy_reads_its_own_records.py",
+      "sha256": "3bd4828b85f904d52c350549be2b3b1ad41850636704b13c5530a21d65b5abf3"
     },
     {
       "bytes": 4127,
@@ -751,6 +756,6 @@
   "repository": "https://github.com/nouents/noument-mind-domes",
   "selection_sha256": "fe0411055e99cca0296ab1fc4aa1ebd1f4a4c1c4ef84d435b6ca76256b6dff84",
   "symlink_disposition": "none permitted outside the candidate (POL012)",
-  "tree_sha256": "682593a55e802e784685c85663e3e4fd4ca0e4f53bb66d8d4365a41b9bce7597",
+  "tree_sha256": "0bc28417c24cf433a70da29a00226901909ee7289b0947bee0e46410bdd886df",
   "unit": []
 }
